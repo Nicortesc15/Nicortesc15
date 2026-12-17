@@ -1,5 +1,12 @@
-## Hi there 👋
+**Machine Learning Engineer | Scientific AI & Deep Learning**
 
+📍 Munich, Germany · M.Sc. CSE @ TU Munich
+
+Building scalable, physics-enhanced deep learning models for dynamical systems and 3D engineering simulations.
+
+`Python` · `PyTorch` · `C++` · `Julia` · `GNNs` · `Transformers` · `HPC`
+
+[LinkedIn](www.linkedin.com/in/nicolas-cortes-cendales) · [Email](mailto:nicortesc1525@gmail.com)
 <!--
 **Nicortesc15/Nicortesc15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
